@@ -9,6 +9,8 @@
 .github/screenshots/history-range.png
 .github/screenshots/overview.png
 .github/screenshots/percent-change.png
+.github/screenshots/snapshot-order-after.png
+.github/screenshots/snapshot-order-before.png
 .github/screenshots/top-movers.png
 .github/screenshots/trend-alerts.png
 public/favicon.png
